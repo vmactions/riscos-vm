@@ -115,7 +115,7 @@ jobs:
     - name: Test in RISCOS
       if: ${{ contains(fromJSON('{"x86_64":[],"aarch64":[],"riscv64":[],"powerpc64":[],"sparc64":[],"ppc64le":[],"s390x":[],"i386":[],"loongarch64":[],"armv7":["tar"]}')[matrix.arch == '' && 'x86_64' || matrix.arch], 'sshfs') }}
       id: test
-      uses: vmactions/riscos-vm@77dbff08958d6ec3609c5a8b9d7b3e444f2deaaa
+      uses: vmactions/riscos-vm@20083d8a75be9f720a8f75b450fc8fac595ab8dc
       with:
         envs: 'DEBUG MYTOKEN MYTOKEN2'
         prepare: |
@@ -261,7 +261,7 @@ jobs:
     - name: Test in RISCOS
       if: ${{ contains(fromJSON('{"x86_64":[],"aarch64":[],"riscv64":[],"powerpc64":[],"sparc64":[],"ppc64le":[],"s390x":[],"i386":[],"loongarch64":[],"armv7":["tar"]}')[matrix.arch == '' && 'x86_64' || matrix.arch], 'nfs') }}
       id: test
-      uses: vmactions/riscos-vm@77dbff08958d6ec3609c5a8b9d7b3e444f2deaaa
+      uses: vmactions/riscos-vm@20083d8a75be9f720a8f75b450fc8fac595ab8dc
       with:
         envs: 'DEBUG MYTOKEN MYTOKEN2'
         prepare: |
@@ -470,7 +470,7 @@ jobs:
     - name: Test in RISCOS
       if: ${{ contains(fromJSON('{"x86_64":[],"aarch64":[],"riscv64":[],"powerpc64":[],"sparc64":[],"ppc64le":[],"s390x":[],"i386":[],"loongarch64":[],"armv7":["tar"]}')[matrix.arch == '' && 'x86_64' || matrix.arch], 'scp') }}
       id: test
-      uses: vmactions/riscos-vm@77dbff08958d6ec3609c5a8b9d7b3e444f2deaaa
+      uses: vmactions/riscos-vm@20083d8a75be9f720a8f75b450fc8fac595ab8dc
       with:
         envs: 'DEBUG MYTOKEN MYTOKEN2'
         prepare: |
@@ -597,7 +597,7 @@ jobs:
     - name: Test in RISCOS
       if: ${{ contains('{"x86_64":[],"aarch64":[],"riscv64":[],"powerpc64":[],"sparc64":[],"ppc64le":[],"s390x":[],"i386":[],"loongarch64":[],"armv7":["tar"]}', 'tar') }}
       id: test
-      uses: vmactions/riscos-vm@77dbff08958d6ec3609c5a8b9d7b3e444f2deaaa
+      uses: vmactions/riscos-vm@20083d8a75be9f720a8f75b450fc8fac595ab8dc
       with:
         mem: 4096
         debug: true
@@ -665,7 +665,7 @@ jobs:
     - name: Test in RISCOS
       if: ${{ contains('{"x86_64":[],"aarch64":[],"riscv64":[],"powerpc64":[],"sparc64":[],"ppc64le":[],"s390x":[],"i386":[],"loongarch64":[],"armv7":["tar"]}', '9p') }}
       id: test
-      uses: vmactions/riscos-vm@77dbff08958d6ec3609c5a8b9d7b3e444f2deaaa
+      uses: vmactions/riscos-vm@20083d8a75be9f720a8f75b450fc8fac595ab8dc
       with:
         mem: 4096
         debug: true
@@ -773,7 +773,7 @@ jobs:
     - name: Test in RISCOS
       if: ${{ contains(fromJSON('{"x86_64":[],"aarch64":[],"riscv64":[],"powerpc64":[],"sparc64":[],"ppc64le":[],"s390x":[],"i386":[],"loongarch64":[],"armv7":["tar"]}')[matrix.arch == '' && 'x86_64' || matrix.arch], 'rsync') }}
       id: test
-      uses: vmactions/riscos-vm@77dbff08958d6ec3609c5a8b9d7b3e444f2deaaa
+      uses: vmactions/riscos-vm@20083d8a75be9f720a8f75b450fc8fac595ab8dc
       with:
         envs: 'MYTOKEN MYTOKEN2'
         prepare: |
@@ -870,7 +870,7 @@ jobs:
         sparse-checkout-cone-mode: true
     - name: Test in RISCOS
       id: test
-      uses: vmactions/riscos-vm@77dbff08958d6ec3609c5a8b9d7b3e444f2deaaa
+      uses: vmactions/riscos-vm@20083d8a75be9f720a8f75b450fc8fac595ab8dc
       with:
         debug: true
         debug-on-error: ${{ vars.DEBUG_ON_ERROR }}
@@ -952,7 +952,7 @@ jobs:
         echo "LOOKUP=$lookup" >>"$GITHUB_ENV"
     - name: Test in RISCOS
       continue-on-error: true
-      uses: vmactions/riscos-vm@77dbff08958d6ec3609c5a8b9d7b3e444f2deaaa
+      uses: vmactions/riscos-vm@20083d8a75be9f720a8f75b450fc8fac595ab8dc
       with:
         debug: true
         dns-server: ${{ env.DNS_SERVER }}
@@ -1044,7 +1044,7 @@ jobs:
         sparse-checkout-cone-mode: true
     - name: Test in RISCOS
       id: test
-      uses: vmactions/riscos-vm@77dbff08958d6ec3609c5a8b9d7b3e444f2deaaa
+      uses: vmactions/riscos-vm@20083d8a75be9f720a8f75b450fc8fac595ab8dc
       with:
         arch: ${{ matrix.arch }}
         debug: true
@@ -1092,7 +1092,7 @@ jobs:
     - name: Test in RISCOS
       if: ${{ contains(fromJSON('{"x86_64":[],"aarch64":[],"riscv64":[],"powerpc64":[],"sparc64":[],"ppc64le":[],"s390x":[],"i386":[],"loongarch64":[],"armv7":["tar"]}')['x86_64'], 'rsync') }}
       id: test
-      uses: vmactions/riscos-vm@77dbff08958d6ec3609c5a8b9d7b3e444f2deaaa
+      uses: vmactions/riscos-vm@20083d8a75be9f720a8f75b450fc8fac595ab8dc
       with:
         envs: 'MYTOKEN MYTOKEN2'
         prepare: |
@@ -1203,7 +1203,7 @@ jobs:
     - name: Test in RISCOS
       if: ${{ contains(fromJSON('{"x86_64":[],"aarch64":[],"riscv64":[],"powerpc64":[],"sparc64":[],"ppc64le":[],"s390x":[],"i386":[],"loongarch64":[],"armv7":["tar"]}')['x86_64'], 'rsync') }}
       id: test
-      uses: vmactions/riscos-vm@77dbff08958d6ec3609c5a8b9d7b3e444f2deaaa
+      uses: vmactions/riscos-vm@20083d8a75be9f720a8f75b450fc8fac595ab8dc
       with:
         mem: 4096
         debug: true
@@ -1260,7 +1260,7 @@ jobs:
     - name: Test in RISCOS
       if: ${{ contains(fromJSON('{"x86_64":[],"aarch64":[],"riscv64":[],"powerpc64":[],"sparc64":[],"ppc64le":[],"s390x":[],"i386":[],"loongarch64":[],"armv7":["tar"]}')['x86_64'], 'rsync') }}
       id: test
-      uses: vmactions/riscos-vm@77dbff08958d6ec3609c5a8b9d7b3e444f2deaaa
+      uses: vmactions/riscos-vm@20083d8a75be9f720a8f75b450fc8fac595ab8dc
       with:
         mem: 4096
         debug: true
@@ -1335,7 +1335,7 @@ jobs:
     - name: Test in RISCOS
       if: ${{ contains(fromJSON('{"x86_64":[],"aarch64":[],"riscv64":[],"powerpc64":[],"sparc64":[],"ppc64le":[],"s390x":[],"i386":[],"loongarch64":[],"armv7":["tar"]}')['x86_64'], 'rsync') }}
       id: test
-      uses: vmactions/riscos-vm@77dbff08958d6ec3609c5a8b9d7b3e444f2deaaa
+      uses: vmactions/riscos-vm@20083d8a75be9f720a8f75b450fc8fac595ab8dc
       with:
         mem: 4096
         debug: true
@@ -1391,7 +1391,7 @@ jobs:
     - name: Test in RISCOS
       if: ${{ contains(fromJSON('{"x86_64":[],"aarch64":[],"riscv64":[],"powerpc64":[],"sparc64":[],"ppc64le":[],"s390x":[],"i386":[],"loongarch64":[],"armv7":["tar"]}')['x86_64'], 'rsync') }}
       id: test
-      uses: vmactions/riscos-vm@77dbff08958d6ec3609c5a8b9d7b3e444f2deaaa
+      uses: vmactions/riscos-vm@20083d8a75be9f720a8f75b450fc8fac595ab8dc
       with:
         mem: 4096
         debug: true
@@ -1460,7 +1460,7 @@ jobs:
     - name: Test in RISCOS
       id: testerr
       continue-on-error: true
-      uses: vmactions/riscos-vm@77dbff08958d6ec3609c5a8b9d7b3e444f2deaaa
+      uses: vmactions/riscos-vm@20083d8a75be9f720a8f75b450fc8fac595ab8dc
       with:
         debug: true
         # A command that EXISTS and fails, rather than `false` or a made-up
@@ -1506,7 +1506,7 @@ jobs:
     - name: Test in RISCOS
       id: testpass
       continue-on-error: true
-      uses: vmactions/riscos-vm@77dbff08958d6ec3609c5a8b9d7b3e444f2deaaa
+      uses: vmactions/riscos-vm@20083d8a75be9f720a8f75b450fc8fac595ab8dc
       with:
         debug: true
         # No `true` and no double quotes: this body runs on every guest, and
